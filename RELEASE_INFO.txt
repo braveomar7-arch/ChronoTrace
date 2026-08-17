@@ -1,0 +1,16 @@
+ChronoTrace
+Version: 0.5.0
+Status: Alpha / forensic development release
+Platform: Windows
+License: MIT
+
+Main source SHA-256:
+f7f9c117b61b939a3ddcbda7d23f83e8e786756da9c5f1526976c3c867cf0c4d
+
+Major modules:
+History / Downloads / Search Terms / Bookmarks / Cookies / Favicons / Top Sites /
+Autofill / Login Metadata / Preferences / Sessions Inventory / Extensions / Timeline /
+Evidence Manifest / Full HTML Report / Evidence Bundle
+
+Password decryption: NOT IMPLEMENTED
+Automatic startup scan: DISABLED

@@ -1,0 +1,6 @@
+# ChronoTrace runtime dependencies
+# Enables Windows drag-and-drop of files/folders into the evidence inventory.
+tkinterdnd2>=0.4.3
+
+# Optional Windows EXE build dependency:
+# pyinstaller>=6
